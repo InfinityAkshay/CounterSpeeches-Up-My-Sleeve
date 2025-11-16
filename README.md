@@ -3,7 +3,7 @@
 This project explores multiple strategies for generating counter speech to hate speech, conditioned on one of five predefined *intentions*. The goal is to produce responses that are aligned with the selected intention while maintaining coherence and conversational quality.
 
 ## Intentions
-The system generates counter speech according to five distinct intentions (e.g., *educational*, *empathetic*, *assertive*, etc.).  
+The system generates counter speech according to five distinct intentions - Denouncing, Fact, Positive, Humour, Question.  
 Each method below incorporates the intention in a different way.
 
 ---
